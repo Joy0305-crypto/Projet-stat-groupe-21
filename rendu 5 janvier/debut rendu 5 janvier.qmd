@@ -1,5 +1,3 @@
-## 
-
 ---
 format: pdf
 editor: visual
@@ -12,10 +10,10 @@ geometry:
 
 ![](~/work/Projet-stat-groupe-21/images/ensai_logo.png){width="45%" fig-align="left"}
 
-# Rendu du 5 janvier
+\textbf{\Large Groupe 21} : OBALA Joy, ZENASNI Safa, GAUCHER Quentin
 
-**Groupe 21**
+# Réferences bibliographiques
 
-------------------------------------------------------------------------
+Sujet :
 
-## Introduction
+## Introduction :
