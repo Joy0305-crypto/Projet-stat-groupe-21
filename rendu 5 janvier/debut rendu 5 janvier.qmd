@@ -7,13 +7,15 @@ geometry:
   - right=2cm
   - bottom=2cm
 ---
-
 ![](~/work/Projet-stat-groupe-21/images/ensai_logo.png){width="45%" fig-align="left"}
+
 
 \textbf{\Large Groupe 21} : OBALA Joy, ZENASNI Safa, GAUCHER Quentin
 
-# Réferences bibliographiques
+\bigskip
 
-Sujet :
+\textbf{\Large Sujet : }
+
+## \textbf{\Large Réferences bibliographiques} :
 
 ## Introduction :
