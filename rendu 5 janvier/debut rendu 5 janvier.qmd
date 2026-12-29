@@ -10,7 +10,7 @@ geometry:
 ![](~/work/Projet-stat-groupe-21/images/ensai_logo.png){width="45%" fig-align="left"}
 
 
-\textbf{\Large Groupe 21} : OBALA Joy, ZENASNI Safa, GAUCHER Quentin
+\textbf{\Large Groupe 21} : OBALA Issey Luce , ZENASNI Safa, GAUCHER Quentin
 
 \bigskip
 
